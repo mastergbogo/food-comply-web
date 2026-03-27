@@ -1,73 +1,15 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>FoodComply AI - Nigerian Food Business Compliance</title>
     <meta name="description" content="Your dynamic and expert AI guide to NAFDAC, CAC, and regulatory compliance for food businesses in Nigeria.">
     <!-- Modern Typography: Inter for body, Outfit for headings -->
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@500;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
-    <div class="app-container">
-        <!-- Sidebar Navigation -->
-        <aside class="sidebar glass-panel">
-            <div class="brand">
-                <div class="logo">FC</div>
-                <h2>FoodComply <span>AI</span></h2>
-            </div>
-            
-            <div class="quick-actions">
-                <h3>Quick Assist</h3>
-                <button class="action-btn" data-action="start">🚀 Start Food Business</button>
-                <button class="action-btn" data-action="cac">🏢 CAC Registration</button>
-                <button class="action-btn" data-action="nafdac">✅ NAFDAC Process</button>
-                <button class="action-btn" data-action="labeling">🏷️ Labeling Rules</button>
-            </div>
-            
-            <div class="sidebar-footer">
-                <p>Expert Nigerian Compliance Consultant</p>
-            </div>
-        </aside>
-
-        <!-- Main Content Area -->
-        <main class="main-content">
-            <header class="top-header glass-panel">
-                <h1>Food Business Compliance Assistant</h1>
-                <div class="status">
-                    <span class="pulse"></span> AI Online
-                </div>
-            </header>
-
-            <div class="chat-container" id="chatContainer">
-                <div class="message ai slide-up">
-                    <div class="avatar">AI</div>
-                    <div class="bubble">
-                        <p>Welcome! I am <strong>FoodComply AI</strong>, your Nigerian Food Business Compliance Expert and Consultant. My goal is to help you legally start, structure, and scale your food business with full regulatory compliance in Nigeria.</p>
-                        <p>What are you currently working on?</p>
-                        <ul>
-                            <li>Starting a new food business from scratch?</li>
-                            <li>Registering an existing food product with NAFDAC?</li>
-                            <li>Setting up your CAC business registration?</li>
-                            <li>Designing compliant food labels?</li>
-                        </ul>
-                        <p>👉 <strong>Reply with what you need help with right now, or use the quick assist options on the left!</strong></p>
-                    </div>
-                </div>
-            </div>
-
-            <div class="input-container glass-panel">
-                <form id="chatForm">
-                    <input type="text" id="userInput" placeholder="Ask about NAFDAC, CAC, or starting a business..." autocomplete="off">
-                    <button type="submit" class="send-btn" aria-label="Send Message" id="sendBtn">
-                        <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
-                    </button>
-                </form>
-            </div>
-        </main>
-    </div>
-    
-    <script src="app.js"></script>
-</body>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
 </html>
