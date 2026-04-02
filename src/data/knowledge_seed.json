@@ -1,0 +1,88 @@
+{
+  "general_start": {
+    "overview": "You want to start a food business from scratch in Nigeria. This is entirely achievable with the right sequential framework.",
+    "steps": [
+      "Business Registration: Register your business name or company with the Corporate Affairs Commission (CAC).",
+      "Facility Setup: Secure a clean production space. It must have distinct areas for raw materials, production, and packaging.",
+      "Standard Operating Procedures (SOPs): Document your recipes, cleaning schedules, and staff hygiene rules.",
+      "NAFDAC Registration: Submit your product for testing, facility inspection, and formal approval."
+    ],
+    "requirements": [
+      "Valid ID and Passport photographs",
+      "CAC Certificate",
+      "Fumigation Certificate (for facility)",
+      "Food Handlers Test Certificates for staff"
+    ],
+    "costTimeline": "- **CAC:** ₦20,000 - ₦60,000 (1 - 2 weeks)\n- **NAFDAC (MSME):** ₦35,000 - ₦55,000 (2 - 4 months)",
+    "proTips": "Start small using NAFDAC's MSME Micro-scale provisions. You can use a dedicated room in your house or a shared kitchen if it meets basic hygiene standards.",
+    "commonMistakes": "Do NOT print your product packaging in bulk until NAFDAC has approved your label design. It is a costly error many startups make.",
+    "nextStep": "Should we discuss how to register your business with CAC today?"
+  },
+  "nafdac_registration": {
+    "overview": "You want to register your food product with NAFDAC to legally sell in supermarkets across Nigeria.",
+    "steps": [
+      "Document Preparation: Gather all required organizational and product documents.",
+      "Application: Submit your application via the NAFDAC NAPIL portal.",
+      "Facility Inspection: NAFDAC officials will inspect your production site for Good Manufacturing Practices (GMP).",
+      "Laboratory Analysis: Submit product samples for safety and quality testing.",
+      "Approval & Number Gathering: Once passed, you receive your NAFDAC certificate and number."
+    ],
+    "requirements": [
+      "CAC Registration Certificate",
+      "Comprehensive product recipe & production process",
+      "Facility layout documentation",
+      "Food Handlers Certificate",
+      "Fumigation Certificate",
+      "Trademark approval (optional but recommended)"
+    ],
+    "costTimeline": "Expect ₦35,000 - ₦60,000 for Micro-Scale enterprises. Timeline is typically 60 to 90 working days from inspection.",
+    "proTips": "Always ensure your production area is well-ventilated, pest-free, and has washable walls/floors before inspection day.",
+    "commonMistakes": "Failing to separate the toilet facilities from the production area is an automatic failure during an inspection.",
+    "nextStep": "Do you need a checklist of what NAFDAC inspectors look for during a facility check?"
+  },
+  "cac_registration": {
+    "overview": "You need to register your food business with the Corporate Affairs Commission (CAC) to make it a legal entity.",
+    "steps": [
+      "Name Search: Search and reserve your proposed business name on the CAC Pre-CAC portal.",
+      "Create Account: Set up an account on the CAC portal.",
+      "Complete Forms: Fill out the required business details (address, nature of business, proprietor details).",
+      "Payment: Pay the statutory fees via Remita.",
+      "Upload Documents: Upload your ID and signatures.",
+      "Approval & Download: Wait for approval and download your digital certificate."
+    ],
+    "requirements": [
+      "Two proposed business names",
+      "Valid Means of Identification (NIN, Drivers License, etc.)",
+      "Passport Photograph",
+      "Signature on a plain white paper",
+      "Valid email and phone number"
+    ],
+    "costTimeline": "Business Name Registration natively costs about ₦10,000 - ₦15,000 online. Engaging an agent may cost ₦20,000 - ₦30,000. It typically takes 3 to 7 working days.",
+    "proTips": "Clearly state 'Food Processing and Packaging' as your nature of business, as NAFDAC will check this later.",
+    "commonMistakes": "Using a name that is already trademarked by another food company, which can lead to legal issues later.",
+    "nextStep": "Do you have a business name in mind so we can check if it sounds compliant?"
+  },
+  "food_labeling": {
+    "overview": "You need to design a compliant food product label meeting Nigerian regulatory standards.",
+    "steps": [
+      "Draft Content: Write out all required information (brand, ingredients, etc.).",
+      "Design Draft: Have a graphic designer create a mock-up incorporating the content.",
+      "Internal Review: Check the mock-up against NAFDAC requirements.",
+      "Submission: Submit the draft to NAFDAC during your registration process."
+    ],
+    "requirements": [
+      "Brand Name / Product Name",
+      "List of Ingredients (in descending order of weight)",
+      "Net Weight / Volume",
+      "Manufacturer's Full Address (No P.O. Box)",
+      "Batch Number",
+      "Production and Expiry Dates (or Best Before)",
+      "Storage Instructions",
+      "Space for NAFDAC Registration Number"
+    ],
+    "costTimeline": "Design costs vary (₦10,000 - ₦50,000+). No separate NAFDAC fee; it's part of your product registration. NAFDAC reviews it closely.",
+    "proTips": "Do NOT make medical claims (e.g., 'Cures diabetes') on your food label unless it is registered as a drug or herbal remedy.",
+    "commonMistakes": "Providing an incomplete address or failing to leave a visible, blank space for where the NAFDAC number will eventually be printed.",
+    "nextStep": "Would you like me to review the draft text for your label?"
+  }
+}
